@@ -16,17 +16,10 @@ Run `/opsx-propose add-category-budget` with this description:
 
 > "Add a `set-budget <category> <amount>` command that stores monthly budgets in `budgets.json`; the summary command shows a warning when a category's spending for the current month exceeds its budget. Include pytest tests."
 
-### 3. Review
-Review `openspec/changes/add-category-budget/`, then run:
-
-```bash
-openspec validate add-category-budget --strict
-```
-
-### 4. Apply
+### 3. Apply
 Run `/opsx-apply`, then confirm `pytest -q` passes.
 
-### 5. Archive
+### 4. Archive
 Run `/opsx-archive`, then commit:
 
 ```bash
